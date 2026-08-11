@@ -1,0 +1,27 @@
+requirements/edx/testing.txt
+  s_a8bdd0876cea09::t_b2b7bc280c2adc 593
+requirements/constraints.txt
+  s_a8bdd0876cea09::t_b2b7bc280c2adc 47
+requirements/edx/base.txt
+  s_a8bdd0876cea09::t_b2b7bc280c2adc 487
+requirements/edx/doc.txt
+  s_a8bdd0876cea09::t_b2b7bc280c2adc 577
+requirements/edx/development.txt
+  s_a8bdd0876cea09::t_b2b7bc280c2adc 760
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "c54fd70e0c90b42466b43a175678b16a37269c00",
+  "prompts": {},
+  "sessions": {
+    "s_a8bdd0876cea09": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "88f1fe17-c787-4768-b70d-dfe45bb88f70",
+        "model": "claude-opus-5"
+      },
+      "human_author": "GitHub <noreply@github.com>"
+    }
+  }
+}
