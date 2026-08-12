@@ -1,0 +1,56 @@
+common/djangoapps/third_party_auth/pipeline.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 81,216-224,233
+openedx/core/djangoapps/user_authn/api/tests/test_serializers.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 8,11,49-75
+openedx/core/djangoapps/user_authn/views/login.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 30,56,59,479,481,483-485,487-490,492-515,517,662-663
+openedx/core/djangoapps/user_authn/views/tests/test_utils.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 10,17-21,330-373
+requirements/edx/testing.txt
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 1085
+openedx/core/djangoapps/user_authn/api/tests/data_mock.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 115-165
+requirements/edx/base.txt
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 865
+requirements/edx/doc.txt
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 1046
+cms/djangoapps/contentstore/rest_api/v2/views/tests/test_home.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 191-206
+common/djangoapps/third_party_auth/models.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 18,321,329-333
+openedx/core/djangoapps/user_authn/views/login_form.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 16-20,39-41,62-72,176,178-184,246-248,252-254
+openedx/core/djangoapps/user_authn/views/tests/test_filters.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 4-5,277-724
+openedx/core/djangoapps/user_authn/views/registration_form.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 13-14,21,38-41,587-601,1309,1320-1325,1327-1331,1333-1351,1353-1356,1358-1370,1372-1381,1383-1400,1402
+mypy.ini
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 9-18,77
+  s_f118ebccbfa9f6::t_965e9962e5d099 78
+openedx/core/djangoapps/user_authn/serializers.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 64-75
+openedx/core/djangoapps/user_authn/views/tests/test_logistration.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 181,184-191,211,355,369
+requirements/edx/development.txt
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 1418
+openedx/core/djangoapps/content/course_overviews/models.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 730
+openedx/core/djangoapps/user_authn/views/utils.py
+  s_f118ebccbfa9f6::t_1c06dda4bb03de 13,16-17,22,122-124,126-138,140-145,147-151,155,159-167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "241033f8f218fe887e26d714c837b5f0829e1219",
+  "prompts": {},
+  "sessions": {
+    "s_f118ebccbfa9f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fa4ac7be-76e7-42e2-84a9-8c1b9a58a46b",
+        "model": "claude-opus-5"
+      },
+      "human_author": "GitHub <noreply@github.com>"
+    }
+  }
+}
